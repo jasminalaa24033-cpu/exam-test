@@ -1,0 +1,319 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    width: 100%;
+    height: 100vh;
+    background-image: url(./img.jpg);
+    background-position: 100% 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+nav{
+    height: 80px;
+    background-color: rgb(19, 59, 59);
+    display: grid;
+    grid-template-columns: 30% 60%;
+    align-content: center;
+    justify-content: space-between;
+}
+nav ul{
+   list-style-type: none;
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    justify-content: space-evenly;
+}
+nav .logo{
+    font-size: 20px;
+    color: antiquewhite;
+    /* padding: 10px; */
+}
+nav ul li a{
+    text-decoration: none;
+    color: antiquewhite;
+    font-size: 20px;
+    /* padding: 10px; */
+}
+@media (max-width:800px){
+    nav{
+            grid-template-columns: 1fr;
+            height: 200px;
+
+    }
+    nav ul{
+        grid-template-columns: 1fr;
+    }
+    nav .logo{
+        text-align: center;
+        font-size: 30px;
+        color: burlywood;
+    }
+    nav ul {
+        text-align: center;
+    }
+}
+header .title{
+    text-align: center;
+    margin-top: 40px;
+}
+header .title h1{
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header .act{
+    display: grid;
+    grid-template-columns: repeat(3,300px);
+    width: 100%;
+    height: 300px;
+    justify-content: center;
+    align-content: center;
+    gap: 30px;
+    text-align: center;
+}
+header .act div{
+    background-color: rgba(0, 0, 0, 0.356);
+    border-radius: 20px;
+    transition: transform 1s;
+}
+header .act div:hover{
+    transform: scale(1.2,1);
+}
+header .act div h3{
+    font-size: 30px;
+}
+footer{
+    width: 100%;
+    height: 100px;
+    background-color: aqua;
+    position: absolute;
+    bottom: 0; ;
+    /* text-align: center; */
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    justify-content: center;
+    align-content: center;
+    font-size: 30px;
+
+}
+@media (min-width:740px) and (max-width:967px){
+    header .act{
+        grid-template-columns: 70%;
+    }
+}
+@media (max-width:739px){
+    header{
+        height: 150vh;
+    }
+    header .act{
+        grid-template-columns: 70%;
+        font-size: 20px;
+    }
+    footer{
+        position:relative ;
+        top:300px
+        
+    }
+    header .title{
+        margin-bottom: 90px;
+    }
+}
+.login{
+    width: 100%;
+    height: 100vh;
+    background-color: blue;
+
+}
+.login h3{
+    text-align: center;
+    /* margin-top: 20px; */
+}
+.login .f1{
+    width: 100%;
+    height: 400px;
+    /* background-color: beige; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.login .f1 form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    gap: 20px;
+    background-color: rgba(0, 0, 0, 0.281);
+    width: 80%;
+    height: 300px;
+
+}
+.login .f1 form button{
+    width: 60px;
+    transition: all 1s;
+}
+.login .f1 form button:hover{
+    background-color: yellow;
+    color: blue;
+}
+.login .f1 form input{
+    padding: 10px;
+    transition:background-color 1s  ;
+}
+.login .f1 form input:focus{
+    background-color: yellow;
+    width: 70%;
+}
+.reg{
+    width: 100%;
+    height: 100vh;
+    background-color: blue;
+}
+.reg h3{
+    text-align: center;
+    margin-bottom: 30px;
+   padding-top: 20px;
+}
+.reg .f2{
+    width: 100%;
+    height: 400px;
+    /* background-color: beige; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.reg .f2 form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    gap: 20px;
+    background-color: rgba(0, 0, 0, 0.281);
+    width: 80%;
+    height: 400px;
+
+}
+.reg .f2 form input{
+    width: 70%;
+}
+.booking{
+    width: 100%;
+    height: 100vh;
+    background-color: blue;
+}
+.booking h3{
+    text-align: center;
+    margin-bottom: 30px;
+   padding-top: 20px;
+}
+.booking .f3 form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    gap: 5px;
+    background-color: rgba(0, 0, 0, 0.281);
+    width: 80%;
+    height: 500px;
+
+}
+.booking .f3{
+    width: 100%;
+    height: 400px;
+    /* background-color: beige; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.blog{
+    background-color: blue;
+    width: 100%;
+    height: 100vh;
+}
+.blog h4{
+    font-size: 30px;
+    padding: 20px;
+    text-align: center;
+}
+.blog .posts{
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(3,300px);
+    justify-content: space-evenly;
+    align-content: center;
+}
+.blog .posts div{
+transition : transform 1s;
+background-color: blanchedalmond;
+border-radius: 20px;
+text-align: center;
+}
+.blog .posts div:hover{
+    transform: translatey(-10px);
+}
+.blog .posts img{
+    width: 100%;
+    height: 200px;
+}
+.blog .posts div button{
+    border-radius: 10px;
+    padding: 10px;
+    transition: all 1s;
+    animation:bob 5s infinite ease-in-out ;
+transition: animation 4s;
+   
+}
+.blog .posts div button:hover{
+    
+    color: antiquewhite;
+}
+@keyframes bob{
+    10%{
+        background-color: aqua;
+    }
+    
+    50%{
+        background-color: brown;
+    }
+    100%{
+        background-color: chocolate;
+    }
+
+}
+.about{
+    background-color: blue;
+    width: 100%;
+    height: 100vh;
+}
+.about h2{
+    text-align: center;
+    padding: 20px;
+    font-size: 30px;
+}
+.about .opinion p 
+{
+    margin-bottom: 10px;
+}
+.about .stuff{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+
+}
+.about .stuff div{
+    background-color: rgba(255, 255, 0, 0.884);
+    width: 300px;
+}
